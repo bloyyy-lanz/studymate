@@ -1,5 +1,5 @@
-import React, { useState, useEffect, useRef, useCallback } from 'react';
-
+import * as React from 'react';
+import { useState, useEffect, useRef, useCallback } from 'react';
 // ============================================================================
 // 1. WEB AUDIO SYNTHESIZER, PARTICLE CANVAS & UNIFIED BRAND IDENTITY
 // ============================================================================
